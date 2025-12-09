@@ -5,9 +5,9 @@
       "title": "Mountain Sunset",
       "category": "nature",
       "is_premium": true,
-      "thumbnail_url": "https://your-cdn.com/thumbnails/mountain_sunset_001.jpg",
-      "standard_url": "https://your-cdn.com/standard/mountain_sunset_001.jpg",
-      "premium_url": "https://your-cdn.com/premium/mountain_sunset_001.jpg",
+      "thumbnail_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400",
+      "standard_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=2000",
+      "premium_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=2000",
       "download_count": 0,
       "date_added": "2025-12-08T10:00:00Z"
     }
