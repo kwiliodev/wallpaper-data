@@ -22,5 +22,16 @@
       "download_count": 2100,
       "date_added": "2025-12-02T10:00:00Z"
     },
+    {
+      "id": "4",
+      "title": "Ocean Depths",
+      "is_premium": true,
+      "standard_url": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=2000",
+      "premium_url": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=2000",
+      "thumbnail_url": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400",
+      "category": "nature",
+      "download_count": 1750,
+      "date_added": "2025-12-04T10:00:00Z"
+    },
   ]
 }
