@@ -10,6 +10,17 @@
       "premium_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=2000",
       "download_count": 0,
       "date_added": "2025-12-08T10:00:00Z"
-    }
+    },
+    {
+      "id": "2",
+      "title": "Abstract Waves",
+      "is_premium": false,
+      "standard_url": "https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=2000",
+      "premium_url": "https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=2000",
+      "thumbnail_url": "https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=400",
+      "category": "abstract",
+      "download_count": 2100,
+      "date_added": "2025-12-02T10:00:00Z"
+    },
   ]
 }
