@@ -4,7 +4,7 @@
       "id": "mountain_sunset_001",
       "title": "Mountain Sunset",
       "category": "nature",
-      "is_premium": false,
+      "is_premium": true,
       "thumbnail_url": "https://your-cdn.com/thumbnails/mountain_sunset_001.jpg",
       "standard_url": "https://your-cdn.com/standard/mountain_sunset_001.jpg",
       "premium_url": "https://your-cdn.com/premium/mountain_sunset_001.jpg",
